@@ -8,16 +8,16 @@ This is a barebones React Native application ready to run on iOS XCode Simulator
 - **Package Manager:** Yarn 3.6.4
 - **Node Version:** v22
 - **Language:** TypeScript
-- **Project Location:** `./WebviewApp/`
+- **Project Location:** `./BarebonesApp/`
 
 ## Running the App
 
 ### Option 1: Using Yarn (Recommended) to launch simulator
 
-Navigate to the WebviewApp directory and run:
+Navigate to the BarebonesApp directory and run:
 
 ```bash
-cd WebviewApp
+cd BarebonesApp
 yarn ios
 ```
 
@@ -30,7 +30,7 @@ This will:
 
 1. Open the workspace in XCode:
    ```bash
-   open WebviewApp/ios/WebviewApp.xcworkspace
+   open BarebonesApp/ios/BarebonesApp.xcworkspace
    ```
 
 2. Select a simulator from the device dropdown (e.g., iPhone 16 Pro)
@@ -39,16 +39,16 @@ This will:
 
 4. In a separate terminal, start the Metro bundler:
    ```bash
-   cd WebviewApp
+   cd BarebonesApp
    yarn start
    ```
 
 ## Project Structure
 
 ```
-WebviewApp/
+BarebonesApp/
 ├── ios/                        # iOS native code
-│   ├── WebviewApp.xcworkspace  # Open this in XCode
+│   ├── BarebonesApp.xcworkspace  # Open this in XCode
 │   └── Podfile                 # CocoaPods dependencies
 ├── android/                    # Android native code
 ├── App.tsx                     # Main app component
@@ -58,7 +58,7 @@ WebviewApp/
 
 ## Available Scripts
 
-From the `WebviewApp` directory:
+From the `BarebonesApp` directory:
 
 - `yarn start` - Start Metro bundler
 - `yarn ios` - Build and run on iOS simulator
@@ -72,7 +72,7 @@ If you encounter issues:
 
 1. **Clean install:**
    ```bash
-   cd WebviewApp
+   cd BarebonesApp
    rm -rf node_modules yarn.lock
    yarn install
    cd ios && pod install && cd ..
@@ -86,12 +86,12 @@ If you encounter issues:
 3. **Clean build (from ios directory):**
    ```bash
    cd ios
-   xcodebuild clean -workspace WebviewApp.xcworkspace -scheme WebviewApp
+   xcodebuild clean -workspace BarebonesApp.xcworkspace -scheme BarebonesApp
    ```
 
 ## Next Steps
 
-- The main app code is in `WebviewApp/App.tsx`
+- The main app code is in `BarebonesApp/App.tsx`
 - Edit this file and save to see changes via Fast Refresh
 - Press `R` in the iOS Simulator to reload manually
 - Press `Cmd+D` to open the developer menu

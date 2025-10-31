@@ -1,6 +1,6 @@
-# iOS Charts Sandbox - WebView Solution 1
+# React Native Barebones App
 
-A barebones React Native application configured for iOS development.
+A barebones React Native application configured for iOS and Android development.
 
 ## ✅ What's Included
 
@@ -17,7 +17,7 @@ A barebones React Native application configured for iOS development.
 To run the app immediately:
 
 ```bash
-cd WebviewApp
+cd BarebonesApp
 yarn ios
 ```
 
@@ -26,7 +26,7 @@ This will start Metro bundler and launch the iOS Simulator automatically.
 ## 📱 Alternative: Run from XCode
 
 ```bash
-open WebviewApp/ios/WebviewApp.xcworkspace
+open BarebonesApp/ios/BarebonesApp.xcworkspace
 ```
 
 Then press **⌘R** to run in the simulator.
@@ -37,8 +37,8 @@ See [QUICKSTART.md](./QUICKSTART.md) for detailed instructions, troubleshooting,
 
 ## 🛠 Development
 
-- **Main app file:** `WebviewApp/App.tsx`
-- **iOS code:** `WebviewApp/ios/`
+- **Main app file:** `BarebonesApp/App.tsx`
+- **iOS code:** `BarebonesApp/ios/`
 - **Fast Refresh:** Enabled - changes appear instantly
 - **Developer Menu:** Press `Cmd+D` in simulator
 
@@ -51,11 +51,11 @@ See [QUICKSTART.md](./QUICKSTART.md) for detailed instructions, troubleshooting,
 ## 📂 Project Structure
 
 ```
-webview-soln-1/
-├── WebviewApp/               # React Native app
+react-native-barebones-app/
+├── BarebonesApp/             # React Native app directory
 │   ├── ios/                  # iOS native code
 │   ├── android/              # Android native code
-│   ├── App.tsx               # Main app component
+│   ├── App.tsx               # Main app component (barebones)
 │   └── package.json          # Dependencies
 ├── QUICKSTART.md            # Detailed guide
 └── README.md                # This file
@@ -63,5 +63,5 @@ webview-soln-1/
 
 ---
 
-**Ready to develop!** 🎉 Start by editing `WebviewApp/App.tsx` and see your changes instantly.
+**Ready to develop!** 🎉 Start by editing `BarebonesApp/App.tsx` and see your changes instantly.
 
